@@ -2,7 +2,7 @@
 
 # Modified_Turtle_Clamp
 
-![](/project.svg)
+![](/project.png)
 
 
 
