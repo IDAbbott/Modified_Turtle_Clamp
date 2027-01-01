@@ -152,11 +152,12 @@
         },
         {
           "name": "xDist",
-          "ioValue": -9.5
+          "ioValue": 0,
+          "currentEquation": "0"
         },
         {
           "name": "yDist",
-          "ioValue": 0.5
+          "ioValue": 0
         },
         {
           "name": "zDist",
@@ -600,10 +601,10 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2016,
-      "y": 0.5466,
+      "x": 0.1958,
+      "y": 0.5656,
       "uniqueID": "id-718",
-      "name": "Molecule",
+      "name": "Main",
       "topLevel": false,
       "allAtoms": [
         {
@@ -718,6 +719,69 @@
               "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
+        },
+        {
+          "atomType": "Circle",
+          "x": 0.0615,
+          "y": 0.8551,
+          "uniqueID": "id-748",
+          "ioValues": [
+            {
+              "name": "diameter",
+              "ioValue": 32
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.149,
+          "y": 0.8767,
+          "uniqueID": "id-751",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 38
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0,
+              "currentEquation": "0"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0,
+              "currentEquation": "0"
+            }
+          ]
+        },
+        {
+          "atomType": "Rotate",
+          "x": 0.2245,
+          "y": 0.874,
+          "uniqueID": "id-757",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "x-axis degrees",
+              "ioValue": 0
+            },
+            {
+              "name": "y-axis degrees",
+              "ioValue": 0,
+              "currentEquation": "0"
+            },
+            {
+              "name": "z-axis degrees",
+              "ioValue": 50
+            }
+          ]
         }
       ],
       "allConnectors": [
@@ -750,6 +814,16 @@
           "ap2Name": "remove",
           "ap1ID": "id-741",
           "ap2ID": "id-728"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-748",
+          "ap2ID": "id-751"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-751",
+          "ap2ID": "id-757"
         }
       ],
       "fileTypeVersion": 1.1
