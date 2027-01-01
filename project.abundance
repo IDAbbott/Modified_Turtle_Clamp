@@ -677,7 +677,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 115
+              "ioValue": 110
             },
             {
               "name": "yDist",
@@ -846,11 +846,12 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 50
+                  "ioValue": 42
                 },
                 {
                   "name": "y length",
-                  "ioValue": 30
+                  "ioValue": 30,
+                  "currentEquation": "30"
                 }
               ]
             },
@@ -975,8 +976,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.6427,
-              "y": 0.4735,
+              "x": 0.6411,
+              "y": 0.4627,
               "uniqueID": "id-1292",
               "ioValues": [
                 {
