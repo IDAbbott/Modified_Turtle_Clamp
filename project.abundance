@@ -25,9 +25,143 @@
               "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
+        },
+        {
+          "atomType": "Circle",
+          "x": 0.151,
+          "y": 0.847,
+          "uniqueID": "id-1022",
+          "ioValues": [
+            {
+              "name": "diameter",
+              "ioValue": 125
+            }
+          ]
+        },
+        {
+          "atomType": "Circle",
+          "x": 0.162,
+          "y": 0.0866,
+          "uniqueID": "id-1025",
+          "ioValues": [
+            {
+              "name": "diameter",
+              "ioValue": 35
+            }
+          ]
+        },
+        {
+          "atomType": "Circle",
+          "x": 0.1526,
+          "y": 0.5683,
+          "uniqueID": "id-1028",
+          "ioValues": [
+            {
+              "name": "diameter",
+              "ioValue": 22
+            }
+          ]
+        },
+        {
+          "atomType": "Extrude",
+          "x": 0.2698,
+          "y": 0.0974,
+          "uniqueID": "id-1031",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "height",
+              "ioValue": 12
+            }
+          ]
+        },
+        {
+          "atomType": "Extrude",
+          "x": 0.2526,
+          "y": 0.5683,
+          "uniqueID": "id-1035",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "height",
+              "ioValue": 10
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.3526,
+          "y": 0.5683,
+          "uniqueID": "id-1039",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 0
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0
+            },
+            {
+              "name": "zDist",
+              "ioValue": 2
+            }
+          ]
+        },
+        {
+          "atomType": "Difference",
+          "x": 0.4552,
+          "y": 0.2084,
+          "uniqueID": "id-1045",
+          "ioValues": [
+            {
+              "name": "retain",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "remove",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
         }
       ],
-      "allConnectors": [],
+      "allConnectors": [
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1025",
+          "ap2ID": "id-1031"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1028",
+          "ap2ID": "id-1035"
+        },
+        {
+          "ap2Name": "retain",
+          "ap1ID": "id-1031",
+          "ap2ID": "id-1045"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1035",
+          "ap2ID": "id-1039"
+        },
+        {
+          "ap2Name": "remove",
+          "ap1ID": "id-1039",
+          "ap2ID": "id-1045"
+        }
+      ],
       "fileTypeVersion": 1.1
     },
     {
