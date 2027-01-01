@@ -8,8 +8,8 @@
   "allAtoms": [
     {
       "atomType": "Molecule",
-      "x": 0.1031,
-      "y": 0.6657,
+      "x": 0.1005,
+      "y": 0.663,
       "uniqueID": "id-1018",
       "name": "Arms",
       "topLevel": false,
@@ -820,8 +820,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.1021,
-          "y": 0.1651,
+          "x": 0.1068,
+          "y": 0.1624,
           "uniqueID": "id-1248",
           "name": "Arm",
           "topLevel": false,
@@ -846,7 +846,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 38
+                  "ioValue": 34
                 },
                 {
                   "name": "y length",
@@ -879,8 +879,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": -5
                 },
                 {
                   "name": "yDist",
@@ -905,12 +904,12 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": -5
                 },
                 {
                   "name": "yDist",
-                  "ioValue": -55
+                  "ioValue": -55,
+                  "currentEquation": "-55"
                 },
                 {
                   "name": "zDist",
@@ -976,8 +975,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.6417,
-              "y": 0.4492,
+              "x": 0.6427,
+              "y": 0.46,
               "uniqueID": "id-1292",
               "ioValues": [
                 {
@@ -986,7 +985,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -28
+                  "ioValue": -26
                 },
                 {
                   "name": "yDist",
