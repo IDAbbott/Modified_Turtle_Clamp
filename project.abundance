@@ -644,8 +644,8 @@
         },
         {
           "atomType": "Difference",
-          "x": 0.2005,
-          "y": 0.3545,
+          "x": 0.3385,
+          "y": 0.3788,
           "uniqueID": "id-728",
           "ioValues": [
             {
@@ -660,13 +660,62 @@
         },
         {
           "atomType": "Circle",
-          "x": 0.1422,
-          "y": 0.6846,
+          "x": 0.1068,
+          "y": 0.6684,
           "uniqueID": "id-732",
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 10
+              "ioValue": 23
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.1729,
+          "y": 0.6819,
+          "uniqueID": "id-735",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 40
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0,
+              "currentEquation": "0"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.2865,
+          "y": 0.5683,
+          "uniqueID": "id-741",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": true
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
         }
@@ -678,8 +727,28 @@
           "ap2ID": "id-728"
         },
         {
-          "ap2Name": "remove",
+          "ap2Name": "Shape 1",
           "ap1ID": "id-725",
+          "ap2ID": "id-741"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-728",
+          "ap2ID": "id-720"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-732",
+          "ap2ID": "id-735"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-735",
+          "ap2ID": "id-741"
+        },
+        {
+          "ap2Name": "remove",
+          "ap1ID": "id-741",
           "ap2ID": "id-728"
         }
       ],
@@ -812,6 +881,11 @@
       "ap2Name": "geometry",
       "ap1ID": "id-478",
       "ap2ID": "id-482"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-718",
+      "ap2ID": "id-19"
     },
     {
       "ap2Name": "Shape 2",
