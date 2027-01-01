@@ -8,8 +8,8 @@
   "allAtoms": [
     {
       "atomType": "Molecule",
-      "x": 0.1005,
-      "y": 0.663,
+      "x": 0.0995,
+      "y": 0.6521,
       "uniqueID": "id-1018",
       "name": "Arms",
       "topLevel": false,
@@ -863,7 +863,7 @@
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 90
+                  "ioValue": 70
                 }
               ]
             },
@@ -879,12 +879,12 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -5
+                  "ioValue": -15,
+                  "currentEquation": "-15"
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 55,
-                  "currentEquation": "55"
+                  "ioValue": 45
                 },
                 {
                   "name": "zDist",
@@ -894,8 +894,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.2828,
-              "y": 0.7117,
+              "x": 0.2797,
+              "y": 0.7036,
               "uniqueID": "id-1265",
               "ioValues": [
                 {
@@ -904,16 +904,16 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -5
+                  "ioValue": -6
                 },
                 {
                   "name": "yDist",
-                  "ioValue": -55,
-                  "currentEquation": "-55"
+                  "ioValue": -45
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "0"
                 }
               ]
             },
@@ -975,8 +975,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.6427,
-              "y": 0.46,
+              "x": 0.6438,
+              "y": 0.4411,
               "uniqueID": "id-1292",
               "ioValues": [
                 {
