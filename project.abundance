@@ -427,8 +427,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0176,
+          "y": 0.1069,
           "uniqueID": "id-377",
           "name": "Shape",
           "type": "geometry",
@@ -436,16 +436,16 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.2462,
+          "x": 0.0176,
+          "y": 0.1711,
           "uniqueID": "id-378",
           "name": "Font_Size",
           "options": []
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.3385,
+          "x": 0.0176,
+          "y": 0.2352,
           "uniqueID": "id-379",
           "name": "Decimals",
           "options": []
@@ -560,8 +560,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.1001,
-      "y": 0.789,
+      "x": 0.0927,
+      "y": 0.7469,
       "uniqueID": "id-478",
       "ioValues": [
         {
@@ -576,8 +576,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.1659,
-      "y": 0.8038,
+      "x": 0.1505,
+      "y": 0.7306,
       "uniqueID": "id-482",
       "ioValues": [
         {
@@ -599,40 +599,91 @@
       ]
     },
     {
-      "atomType": "Assembly",
-      "x": 0.194,
-      "y": 0.6224,
-      "uniqueID": "id-488",
-      "ioValues": [
+      "atomType": "Molecule",
+      "x": 0.2016,
+      "y": 0.5466,
+      "uniqueID": "id-718",
+      "name": "Molecule",
+      "topLevel": false,
+      "allAtoms": [
         {
-          "name": "makeDisjoint",
-          "ioValue": true
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-720",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
         },
         {
-          "name": "Shape 1",
-          "ioValue": "__GEOMETRY_INPUT__"
+          "atomType": "Circle",
+          "x": 0.1474,
+          "y": 0.2165,
+          "uniqueID": "id-722",
+          "ioValues": [
+            {
+              "name": "diameter",
+              "ioValue": 125
+            }
+          ]
         },
         {
-          "name": "Shape 2",
-          "ioValue": "__GEOMETRY_INPUT__"
+          "atomType": "Circle",
+          "x": 0.1453,
+          "y": 0.4952,
+          "uniqueID": "id-725",
+          "ioValues": [
+            {
+              "name": "diameter",
+              "ioValue": 85
+            }
+          ]
         },
         {
-          "name": "Shape3",
-          "ioValue": "__GEOMETRY_INPUT__"
+          "atomType": "Difference",
+          "x": 0.2005,
+          "y": 0.3545,
+          "uniqueID": "id-728",
+          "ioValues": [
+            {
+              "name": "retain",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "remove",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Circle",
+          "x": 0.1422,
+          "y": 0.6846,
+          "uniqueID": "id-732",
+          "ioValues": [
+            {
+              "name": "diameter",
+              "ioValue": 10
+            }
+          ]
         }
-      ]
-    },
-    {
-      "atomType": "Import",
-      "x": 0.0636,
-      "y": 0.65,
-      "uniqueID": "id-602",
-      "fileName": "Offset Turtle Clamp 1.2 Anticlockwise.stl",
-      "name": "Import",
-      "type": "STL",
-      "repoOwner": "IDAbbott",
-      "repoName": "Modified_Turtle_Clamp",
-      "SVGwidth": 10
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "retain",
+          "ap1ID": "id-722",
+          "ap2ID": "id-728"
+        },
+        {
+          "ap2Name": "remove",
+          "ap1ID": "id-725",
+          "ap2ID": "id-728"
+        }
+      ],
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Difference",
@@ -761,21 +812,6 @@
       "ap2Name": "geometry",
       "ap1ID": "id-478",
       "ap2ID": "id-482"
-    },
-    {
-      "ap2Name": "Shape 2",
-      "ap1ID": "id-482",
-      "ap2ID": "id-488"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-488",
-      "ap2ID": "id-19"
-    },
-    {
-      "ap2Name": "Shape 1",
-      "ap1ID": "id-602",
-      "ap2ID": "id-488"
     },
     {
       "ap2Name": "Shape 2",
