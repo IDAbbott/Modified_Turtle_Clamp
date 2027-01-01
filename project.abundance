@@ -754,8 +754,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.4563,
-          "y": 0.4113,
+          "x": 0.3651,
+          "y": 0.4357,
           "uniqueID": "id-829",
           "name": "Slots",
           "topLevel": false,
@@ -1043,8 +1043,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.4583,
-          "y": 0.6494,
+          "x": 0.3625,
+          "y": 0.755,
           "uniqueID": "id-885",
           "name": "Bolts",
           "topLevel": false,
@@ -1085,7 +1085,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 38
+                  "ioValue": 45
                 },
                 {
                   "name": "yDist",
@@ -1125,8 +1125,8 @@
             },
             {
               "atomType": "Assembly",
-              "x": 0.4641,
-              "y": 0.5859,
+              "x": 0.4932,
+              "y": 0.6034,
               "uniqueID": "id-893",
               "ioValues": [
                 {
@@ -1148,6 +1148,10 @@
                 {
                   "name": "Shape4",
                   "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape5",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             },
@@ -1163,7 +1167,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "0"
                 },
                 {
                   "name": "yDist",
@@ -1171,32 +1176,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 3
-                }
-              ]
-            },
-            {
-              "atomType": "Rotate",
-              "x": 0.7391,
-              "y": 0.2544,
-              "uniqueID": "id-942",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "x-axis degrees",
-                  "ioValue": 90
-                },
-                {
-                  "name": "y-axis degrees",
-                  "ioValue": 0,
-                  "currentEquation": "0"
-                },
-                {
-                  "name": "z-axis degrees",
-                  "ioValue": 0
+                  "ioValue": 6
                 }
               ]
             },
@@ -1236,7 +1216,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 4.5
+                  "ioValue": 20
                 }
               ]
             },
@@ -1389,6 +1369,11 @@
               "ap2ID": "id-892"
             },
             {
+              "ap2Name": "Shape4",
+              "ap1ID": "id-958",
+              "ap2ID": "id-893"
+            },
+            {
               "ap2Name": "Shape3",
               "ap1ID": "id-959",
               "ap2ID": "id-893"
@@ -1405,6 +1390,30 @@
             }
           ],
           "fileTypeVersion": 1.1
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.5177,
+          "y": 0.6116,
+          "uniqueID": "id-985",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": true
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
         }
       ],
       "allConnectors": [
@@ -1449,8 +1458,18 @@
           "ap2ID": "id-720"
         },
         {
-          "ap2Name": "remove",
+          "ap2Name": "Shape 1",
           "ap1ID": "id-829",
+          "ap2ID": "id-985"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-885",
+          "ap2ID": "id-985"
+        },
+        {
+          "ap2Name": "remove",
+          "ap1ID": "id-985",
           "ap2ID": "id-825"
         }
       ],
@@ -1458,8 +1477,8 @@
     },
     {
       "atomType": "Difference",
-      "x": 0.4405,
-      "y": 0.6753,
+      "x": 0.4927,
+      "y": 0.6386,
       "uniqueID": "id-8",
       "ioValues": [
         {
