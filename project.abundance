@@ -1240,8 +1240,8 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.3547,
-      "y": 0.5547,
+      "x": 0.3557,
+      "y": 0.5656,
       "uniqueID": "id-1303",
       "name": "Label_Bounding_Box",
       "ioValues": [
