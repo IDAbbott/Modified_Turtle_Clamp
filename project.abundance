@@ -2586,11 +2586,12 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 38
+                  "ioValue": 30
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "0"
                 },
                 {
                   "name": "zDist",
@@ -3179,7 +3180,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 3.5
+                  "ioValue": 6
                 }
               ]
             },
@@ -3203,7 +3204,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 6
+                  "ioValue": 0
                 }
               ]
             }
