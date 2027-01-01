@@ -52,8 +52,8 @@
         },
         {
           "atomType": "Extrude",
-          "x": 0.2474,
-          "y": 0.0649,
+          "x": 0.2464,
+          "y": 0.0812,
           "uniqueID": "id-1031",
           "ioValues": [
             {
@@ -108,8 +108,8 @@
         },
         {
           "atomType": "Difference",
-          "x": 0.5214,
-          "y": 0.1678,
+          "x": 0.5234,
+          "y": 0.1651,
           "uniqueID": "id-1045",
           "ioValues": [
             {
@@ -677,7 +677,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 110
+              "ioValue": 100
             },
             {
               "name": "yDist",
@@ -846,7 +846,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 42
+                  "ioValue": 38
                 },
                 {
                   "name": "y length",
@@ -986,7 +986,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -34
+                  "ioValue": -28
                 },
                 {
                   "name": "yDist",
@@ -1051,8 +1051,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.3318,
-          "y": 0.1542,
+          "x": 0.3365,
+          "y": 0.1326,
           "uniqueID": "id-1286",
           "ioValues": [
             {
@@ -1653,8 +1653,8 @@
     },
     {
       "atomType": "Export",
-      "x": 0.9103,
-      "y": 0.6706,
+      "x": 0.9141,
+      "y": 0.6603,
       "uniqueID": "id-123",
       "ioValues": [
         {
@@ -2398,8 +2398,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1005,
-      "y": 0.2625,
+      "x": 0.0974,
+      "y": 0.2273,
       "uniqueID": "id-718",
       "name": "Main",
       "topLevel": false,
