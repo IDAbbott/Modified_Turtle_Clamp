@@ -84,8 +84,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.2849,
-          "y": 0.46,
+          "x": 0.2804,
+          "y": 0.4566,
           "uniqueID": "id-1039",
           "ioValues": [
             {
@@ -152,8 +152,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.4349,
-          "y": 0.3247,
+          "x": 0.4343,
+          "y": 0.3194,
           "uniqueID": "id-1056",
           "ioValues": [
             {
@@ -370,8 +370,7 @@
                 },
                 {
                   "name": "x-axis degrees",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "y-axis degrees",
@@ -677,7 +676,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 100
+              "ioValue": 104
             },
             {
               "name": "yDist",
@@ -850,8 +849,7 @@
                 },
                 {
                   "name": "y length",
-                  "ioValue": 30,
-                  "currentEquation": "30"
+                  "ioValue": 30
                 }
               ]
             },
@@ -883,8 +881,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 45,
-                  "currentEquation": "45"
+                  "ioValue": 45
                 },
                 {
                   "name": "zDist",
@@ -908,13 +905,11 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": -45,
-                  "currentEquation": "-45"
+                  "ioValue": -45
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 }
               ]
             },
@@ -990,8 +985,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "zDist",
@@ -1439,8 +1433,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1069,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-1437",
               "name": "Shape",
               "type": "geometry",
@@ -1448,16 +1442,16 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1711,
+              "x": 0.0254,
+              "y": 0.2462,
               "uniqueID": "id-1438",
               "name": "Font_Size",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2352,
+              "x": 0.0254,
+              "y": 0.3385,
               "uniqueID": "id-1439",
               "name": "Decimals",
               "options": []
@@ -1842,8 +1836,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1069,
+          "x": 0.0254,
+          "y": 0.1538,
           "uniqueID": "id-1310",
           "name": "Shape",
           "type": "geometry",
@@ -1851,16 +1845,16 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1711,
+          "x": 0.0254,
+          "y": 0.2462,
           "uniqueID": "id-1311",
           "name": "Font_Size",
           "options": []
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.2352,
+          "x": 0.0254,
+          "y": 0.3385,
           "uniqueID": "id-1312",
           "name": "Decimals",
           "options": []
@@ -1946,8 +1940,7 @@
         },
         {
           "name": "Decimals",
-          "ioValue": 1,
-          "currentEquation": "1"
+          "ioValue": 1
         }
       ],
       "topLevel": false,
@@ -2070,8 +2063,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1069,
+          "x": 0.0254,
+          "y": 0.1538,
           "uniqueID": "id-1397",
           "name": "Shape",
           "type": "geometry",
@@ -2079,16 +2072,16 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1711,
+          "x": 0.0254,
+          "y": 0.2462,
           "uniqueID": "id-1398",
           "name": "Font_Size",
           "options": []
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.2352,
+          "x": 0.0254,
+          "y": 0.3385,
           "uniqueID": "id-1399",
           "name": "Decimals",
           "options": []
@@ -2309,8 +2302,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1069,
+          "x": 0.0254,
+          "y": 0.1538,
           "uniqueID": "id-377",
           "name": "Shape",
           "type": "geometry",
@@ -2318,16 +2311,16 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1711,
+          "x": 0.0254,
+          "y": 0.2462,
           "uniqueID": "id-378",
           "name": "Font_Size",
           "options": []
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.2352,
+          "x": 0.0254,
+          "y": 0.3385,
           "uniqueID": "id-379",
           "name": "Decimals",
           "options": []
@@ -2436,7 +2429,7 @@
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 85
+              "ioValue": 64
             }
           ]
         },
@@ -2480,7 +2473,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 40
+              "ioValue": 30
             },
             {
               "name": "yDist",
@@ -2886,13 +2879,11 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "zDist",
@@ -2960,13 +2951,11 @@
                 },
                 {
                   "name": "x-axis degrees",
-                  "ioValue": 90,
-                  "currentEquation": "90"
+                  "ioValue": 90
                 },
                 {
                   "name": "y-axis degrees",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "z-axis degrees",
@@ -3018,8 +3007,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "yDist",
@@ -3207,8 +3195,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "yDist",
