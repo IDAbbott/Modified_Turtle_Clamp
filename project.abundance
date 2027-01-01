@@ -7,22 +7,6 @@
   "topLevel": true,
   "allAtoms": [
     {
-      "atomType": "Difference",
-      "x": 0.5156,
-      "y": 0.1859,
-      "uniqueID": "id-112",
-      "ioValues": [
-        {
-          "name": "retain",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "remove",
-          "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ]
-    },
-    {
       "atomType": "Circle",
       "x": 0.0539,
       "y": 0.9121,
@@ -203,23 +187,6 @@
     },
     {
       "atomType": "Fusion",
-      "x": 0.3889,
-      "y": 0.1341,
-      "uniqueID": "id-349",
-      "ioValues": [
-        {
-          "name": "Shape 1",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "Shape 2",
-          "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ],
-      "unionType": "Fusion"
-    },
-    {
-      "atomType": "Fusion",
       "x": 0.3645,
       "y": 0.8094,
       "uniqueID": "id-354",
@@ -241,10 +208,6 @@
       "y": 0.6165,
       "uniqueID": "id-359",
       "ioValues": [
-        {
-          "name": "Shape 1",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
         {
           "name": "Shape 2",
           "ioValue": "__GEOMETRY_INPUT__"
@@ -273,18 +236,6 @@
         {
           "name": "z-axis degrees",
           "ioValue": 0
-        }
-      ]
-    },
-    {
-      "atomType": "Circle",
-      "x": 0.046,
-      "y": 0.156,
-      "uniqueID": "id-37",
-      "ioValues": [
-        {
-          "name": "diameter",
-          "ioValue": 250
         }
       ]
     },
@@ -514,50 +465,6 @@
       "lastReloadedFromGithubAt": 1784313958799,
       "unitsKey": "Unitless",
       "fileTypeVersion": 1.1
-    },
-    {
-      "atomType": "Circle",
-      "x": 0.046,
-      "y": 0.3143,
-      "uniqueID": "id-40",
-      "ioValues": [
-        {
-          "name": "diameter",
-          "ioValue": 124
-        }
-      ]
-    },
-    {
-      "atomType": "Extrude",
-      "x": 0.2723,
-      "y": 0.1582,
-      "uniqueID": "id-43",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "height",
-          "ioValue": 20
-        }
-      ]
-    },
-    {
-      "atomType": "Difference",
-      "x": 0.1724,
-      "y": 0.2484,
-      "uniqueID": "id-47",
-      "ioValues": [
-        {
-          "name": "retain",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "remove",
-          "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ]
     },
     {
       "atomType": "Extrude",
@@ -1094,11 +1001,12 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "0"
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 10
+                  "ioValue": 15
                 }
               ]
             },
@@ -1418,7 +1326,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 3
+                  "ioValue": 6
                 }
               ]
             }
@@ -1630,11 +1538,6 @@
   ],
   "allConnectors": [
     {
-      "ap2Name": "Shape 1",
-      "ap1ID": "id-112",
-      "ap2ID": "id-359"
-    },
-    {
       "ap2Name": "geometry",
       "ap1ID": "id-12",
       "ap2ID": "id-15"
@@ -1662,17 +1565,7 @@
     {
       "ap2Name": "Shape 2",
       "ap1ID": "id-175",
-      "ap2ID": "id-349"
-    },
-    {
-      "ap2Name": "Shape 2",
-      "ap1ID": "id-175",
       "ap2ID": "id-354"
-    },
-    {
-      "ap2Name": "retain",
-      "ap1ID": "id-19",
-      "ap2ID": "id-112"
     },
     {
       "ap2Name": "geometry",
@@ -1683,11 +1576,6 @@
       "ap2Name": "retain",
       "ap1ID": "id-31",
       "ap2ID": "id-8"
-    },
-    {
-      "ap2Name": "remove",
-      "ap1ID": "id-349",
-      "ap2ID": "id-112"
     },
     {
       "ap2Name": "remove",
@@ -1710,29 +1598,9 @@
       "ap2ID": "id-380"
     },
     {
-      "ap2Name": "retain",
-      "ap1ID": "id-37",
-      "ap2ID": "id-47"
-    },
-    {
       "ap2Name": "number or geometry",
       "ap1ID": "id-380",
       "ap2ID": "id-2"
-    },
-    {
-      "ap2Name": "remove",
-      "ap1ID": "id-40",
-      "ap2ID": "id-47"
-    },
-    {
-      "ap2Name": "Shape 1",
-      "ap1ID": "id-43",
-      "ap2ID": "id-349"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-47",
-      "ap2ID": "id-43"
     },
     {
       "ap2Name": "geometry",
