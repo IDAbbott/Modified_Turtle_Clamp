@@ -667,8 +667,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.6063,
-          "y": 0.1786,
+          "x": 0.6089,
+          "y": 0.1759,
           "uniqueID": "id-1198",
           "ioValues": [
             {
@@ -677,7 +677,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 120
+              "ioValue": 115
             },
             {
               "name": "yDist",
